@@ -1,0 +1,11 @@
+wedding-invitation/
+│
+├── index.html
+├── music.mp3
+│
+└── images/
+    ├── doors.jpg
+    ├── room.jpg
+    ├── box.jpg
+    ├── card1.jpg
+    └── card2.jpg
